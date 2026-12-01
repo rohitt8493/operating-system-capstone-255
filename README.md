@@ -1,4 +1,4 @@
-operating-system-capstone-Rohit-255-
+operating-system-capstone-rohit-255-
 💻 OS Resource Management Simulator
 Operating System Capstone Project
 A Python-based Operating System Resource Management Simulator that demonstrates major OS concepts, including CPU Scheduling, Memory Management, Deadlock Management, and Disk Scheduling.
